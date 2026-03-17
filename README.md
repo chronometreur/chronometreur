@@ -1,4 +1,3 @@
-[CV_Victor_Rodriguez.pdf](https://github.com/user-attachments/files/26069962/CV_Victor_Rodriguez.pdf)
 # 👋 Hola, soy Víctor Rodríguez
 
 Backend Engineer @ Rankmi (ex-CTO @ Osmos)
@@ -39,7 +38,7 @@ He trabajado en sistemas financieros, comercio electrónico y arquitectura de mi
 ---
 
 ## 📄 CV
-[Descargar CV en PDF](./CV_Victor_Rodriguez.pdf)
+[Descargar CV en PDF](https://github.com/user-attachments/files/26069962/CV_Victor_Rodriguez.pdf)
 
 ---
 
