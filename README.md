@@ -1,3 +1,4 @@
+[CV_Victor_Rodriguez.pdf](https://github.com/user-attachments/files/26069962/CV_Victor_Rodriguez.pdf)
 # 👋 Hola, soy Víctor Rodríguez
 
 Backend Engineer @ Rankmi (ex-CTO @ Osmos)
